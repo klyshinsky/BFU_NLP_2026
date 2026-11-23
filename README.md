@@ -11,3 +11,5 @@
 [Лекция 3](https://github.com/klyshinsky/BFU_NLP_2026/blob/main/Lecture_3_W2V_Bert.ipynb) - Векторизация текстов при помощи Word2Vec и Bert.
 
 [Семинар 2](https://github.com/klyshinsky/BFU_NLP_2026/blob/main/Workshop_20261120.ipynb) - Семинар: пишем при помощи нейросети программу, которая будет считать частотность частей речи и синтаксических связей. Просим нейросеть сделать выводы.
+
+[Лекция 4](https://github.com/klyshinsky/BFU_NLP_2026/blob/main/Lecture_4_Classification.ipynb) - Методы классификации, методы оценки точности.
