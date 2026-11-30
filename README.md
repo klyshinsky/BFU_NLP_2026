@@ -15,3 +15,5 @@
 [Лекция 4](https://github.com/klyshinsky/BFU_NLP_2026/blob/main/Lecture_4_Classification.ipynb) - Методы классификации, методы оценки точности.
 
 [Семинар 3](https://github.com/klyshinsky/BFU_NLP_2026/blob/main/Workshop_20261127.ipynb) - Семинар: пишем трехзвенное приложение для анализа отличий между авторами. Но успеваем написать только скачивание произведений с сайта.
+
+[Лекция 5](https://github.com/klyshinsky/BFU_NLP_2026/blob/main/Lecture_5_DecisionTrees.ipynb) - Методы классификации, основанные на деревьях принятия решений.
